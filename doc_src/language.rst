@@ -1762,7 +1762,7 @@ If fish encounters a problem while executing a command, the status variable may 
 
 - 1 is generally the exit status of commands if they failed to perform the requested operation.
 
-- 121 is generally the exit status of commands if they were supplied with invalid arguments.
+- 2 is generally the exit status of commands if they were supplied with invalid arguments, e.g. unrecognized flags, missing or too many arguments, invalid integers, etc.
 
 - 123 means that the command was not executed because the command name contained invalid characters.
 
