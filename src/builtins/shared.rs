@@ -163,6 +163,7 @@ pub const STATUS_READ_TOO_MUCH: c_int = 122;
 /// The status code when an expansion fails, for example, "$foo[bar]"
 pub const STATUS_EXPAND_ERROR: c_int = 121;
 
+/// The status code when no variable names are given to `set -q`.
 pub const STATUS_NO_VARIABLES_GIVEN: c_int = 255;
 
 /// Data structure to describe a builtin.

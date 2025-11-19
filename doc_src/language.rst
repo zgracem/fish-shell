@@ -1776,6 +1776,8 @@ If fish encounters a problem while executing a command, the status variable may 
 
 - 127 means that no function, builtin or command with the given name could be located.
 
+- 255 is the exit status if no variable name was given to ``set --query``.
+
 If a process exits through a signal, the exit status will be 128 plus the number of the signal.
 
 The status can be negated with :doc:`not <cmds/not>` (or ``!``), which is useful in a :ref:`condition <syntax-conditional>`. This turns a status of 0 into 1 and any non-zero status into 0.
