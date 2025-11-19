@@ -1764,6 +1764,8 @@ If fish encounters a problem while executing a command, the status variable may 
 
 - 2 is generally the exit status of commands if they were supplied with invalid arguments, e.g. unrecognized flags, missing or too many arguments, invalid integers, etc.
 
+- 121 means that the command was not executed because an expansion failed, e.g. ``$foo[bar]``.
+
 - 123 means that the command was not executed because the command name contained invalid characters.
 
 - 124 means that the command was not executed because none of the wildcards in the command produced any matches.

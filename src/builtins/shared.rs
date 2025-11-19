@@ -160,7 +160,7 @@ pub const STATUS_UNMATCHED_WILDCARD: c_int = 124;
 pub const STATUS_ILLEGAL_CMD: c_int = 123;
 /// The status code used when `read` is asked to consume too much data.
 pub const STATUS_READ_TOO_MUCH: c_int = 122;
-/// The status code when an expansion fails, for example, "$foo["
+/// The status code when an expansion fails, for example, "$foo[bar]"
 pub const STATUS_EXPAND_ERROR: c_int = 121;
 
 pub const STATUS_NO_VARIABLES_GIVEN: c_int = 255;
