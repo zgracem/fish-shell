@@ -156,7 +156,7 @@ pub const STATUS_NOT_EXECUTABLE: c_int = 126;
 
 /// The status code used when a wildcard had no matches.
 pub const STATUS_UNMATCHED_WILDCARD: c_int = 124;
-/// The status code used when illegal command name is encountered.
+/// The status code used when a command name containing invalid characters is encountered.
 pub const STATUS_ILLEGAL_CMD: c_int = 123;
 /// The status code used when `read` is asked to consume too much data.
 pub const STATUS_READ_TOO_MUCH: c_int = 122;
