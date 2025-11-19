@@ -1772,8 +1772,6 @@ If fish encounters a problem while executing a command, the status variable may 
 
 - 124 means that the command was not executed because none of the wildcards in the command produced any matches.
 
-- 125 means that while an executable with the specified name was located, the operating system could not actually execute the command.
-
 - 126 means that while a file with the specified name was located, it was not executable.
 
 - 127 means that no function, builtin or command with the given name could be located.
