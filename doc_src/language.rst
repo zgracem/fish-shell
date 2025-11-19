@@ -1766,6 +1766,8 @@ If fish encounters a problem while executing a command, the status variable may 
 
 - 121 means that the command was not executed because an expansion failed, e.g. ``$foo[bar]``.
 
+- 122 means that the :doc:`read <cmds/read>` builtin was asked to consume too much data.
+
 - 123 means that the command was not executed because the command name contained invalid characters.
 
 - 124 means that the command was not executed because none of the wildcards in the command produced any matches.
