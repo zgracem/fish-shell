@@ -151,7 +151,7 @@ pub const STATUS_INVALID_ARGS: c_int = 2;
 /// The status code used when a command was not found.
 pub const STATUS_CMD_UNKNOWN: c_int = 127;
 
-/// The status code used when an external command can not be run.
+/// The status code used when an external command with the specified name was located, but was not executable.
 pub const STATUS_NOT_EXECUTABLE: c_int = 126;
 
 /// The status code used when a wildcard had no matches.
